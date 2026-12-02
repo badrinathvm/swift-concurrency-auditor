@@ -1,3 +1,5 @@
+[![Listed on ClaudeMod](https://img.shields.io/badge/Listed%20on-ClaudeMod-10b981?style=flat-square)](https://www.claudemod.com/mods/swift-concurrency-auditor)
+
 # Swift Concurrency Auditor
 
 A Claude Code mod that soft-checks every Swift file Claude edits for concurrency bugs. Nothing is blocked: after each `Edit` or `Write` to a `.swift` file, Claude reads a short note with any findings and can fix them in the same turn, and you see a summary on the status line.
